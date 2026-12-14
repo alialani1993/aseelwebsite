@@ -33,7 +33,7 @@ N.forEach(n=>{const p=P[n[0]];
 g.innerHTML=h;el.appendChild(svg);
 const tip=document.createElement('div');tip.className='kg-tip';el.appendChild(tip);
 let k=1,tx=0,ty=0;const apply=()=>g.setAttribute('transform',`translate(${tx},${ty}) scale(${k})`);
-function fit(){const r=el.getBoundingClientRect();k=Math.min(r.width/W,r.height/H);tx=(r.width-W*k)/2;ty=(r.height-H*k)/2;apply();}
+function fit(){const r=el.getBoundingClientRect();k=Math.max(Math.min(r.width/W,r.height/H),.5);tx=W*k>r.width?10:(r.width-W*k)/2;ty=(r.height-H*k)/2;apply();}
 function zoom(f,cx,cy){const r=el.getBoundingClientRect();cx??=r.width/2;cy??=r.height/2;const nk=Math.min(4,Math.max(.25,k*f));tx=cx-(cx-tx)*nk/k;ty=cy-(cy-ty)*nk/k;k=nk;apply();}
 el.addEventListener('wheel',e=>{e.preventDefault();const r=el.getBoundingClientRect();zoom(e.deltaY<0?1.12:1/1.12,e.clientX-r.left,e.clientY-r.top);},{passive:false});
 const pts=new Map();let moved=0,pinch=0;
