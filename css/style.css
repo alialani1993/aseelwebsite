@@ -1,5 +1,5 @@
 :root {
-  --bg: #f4efe6;
+  --bg: #f9f1ec;
   --card: #fffdf9;
   --ink: #1c1b19;
   --muted: #55514a;
@@ -36,7 +36,7 @@ a:hover { color: var(--teal-dark); }
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(244, 239, 230, 0.92);
+  background: rgba(249, 241, 236, 0.9);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
@@ -225,3 +225,7 @@ section:last-of-type { border-bottom: 0; }
 .kg-ctrl button:hover{background:#f3ede2}
 .kg-hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:#9a8a6c;background:rgba(250,247,241,.9);padding:3px 8px;border-radius:6px;pointer-events:none}
 @media(max-width:600px){.kgraph{height:380px}}
+
+/* Animated heatmap background */
+#heatmap-bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
+body{position:relative;isolation:isolate}
