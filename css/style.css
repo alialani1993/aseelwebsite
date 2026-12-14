@@ -206,3 +206,22 @@ section:last-of-type { border-bottom: 0; }
 .kn-shot{margin-top:28px}.kn-shot summary{cursor:pointer;color:var(--muted,#6b6459);font-size:14px}
 .kn-shot img{width:100%;margin-top:12px;border:1px solid #e6dfd2;border-radius:10px}
 @media(max-width:600px){.knime{gap:28px 18px}.kn{width:84px}.kn::after,.kn::before{display:none}.kn-tip{width:190px}}
+/* KNIME node canvas */
+.kgraph{position:relative;height:460px;margin-top:20px;background:#faf7f1;border:1px solid #e6dfd2;border-radius:14px;overflow:hidden;cursor:grab;touch-action:none;user-select:none}
+.kgraph.dragging{cursor:grabbing}
+.kg-svg{width:100%;height:100%;display:block}
+.kg-edge{fill:none;stroke:#8f8676;stroke-width:1.6}
+.kg-node{cursor:pointer;outline:none}
+.kg-node>rect{transition:filter .15s;filter:drop-shadow(0 2px 1px rgba(0,0,0,.15))}
+.kg-node:hover>rect,.kg-node.act>rect{filter:drop-shadow(0 0 0 #b8955f) drop-shadow(0 6px 10px rgba(0,0,0,.3));stroke:#1c1b19;stroke-width:2}
+.kg-name{font:600 13px Inter,sans-serif;fill:#1c1b19}
+.kg-ic{font:600 19px Inter,sans-serif;fill:#fff;pointer-events:none}
+.kg-cap{font:11px Inter,sans-serif;fill:#6b6459}
+.kg-tip{position:absolute;max-width:270px;background:#1c1b19;color:#f3efe7;font-size:13px;line-height:1.45;padding:12px 14px;border-radius:10px;box-shadow:0 10px 24px -8px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .15s;z-index:3}
+.kg-tip.on{opacity:1}.kg-tip strong{display:block;color:#e0c48e;font-weight:600;margin-bottom:4px}
+.kg-tip em{display:block;color:#cfc6b6;font-size:12px;margin-bottom:6px}
+.kg-ctrl{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.kg-ctrl button{width:34px;height:34px;border-radius:8px;border:1px solid #e0d7c6;background:#fff;color:#1c1b19;font-size:18px;cursor:pointer}
+.kg-ctrl button:hover{background:#f3ede2}
+.kg-hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:#9a8a6c;background:rgba(250,247,241,.9);padding:3px 8px;border-radius:6px;pointer-events:none}
+@media(max-width:600px){.kgraph{height:380px}}
