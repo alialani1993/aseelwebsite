@@ -34,11 +34,14 @@
     <h1>Can cricket chirps predict the temperature?</h1>
     <p class="lead">This project explores whether a measurable cricket-chirp frequency can be used to estimate temperature. By translating a natural pattern into structured data, the analysis turns a simple observation into a practical prediction model.</p>
     <p class="meta"><strong>Tools:</strong> KNIME · Python</p>
-    
+    <div class="actions"><a class="btn btn-primary" href="notebooks/chirp.html" target="_blank" rel="noopener">View Python notebook ↗</a><a class="btn btn-ghost" href="https://colab.research.google.com/drive/1t3dmBUknwTTykxjn0Tk8fDIv8I8SiNp-" target="_blank" rel="noopener">Open in Colab ↗</a></div>
   </div>
   <div class="result"><div class="eyebrow">Key result</div><p>A best-fit linear-regression equation can estimate temperature from cricket chirps.</p></div>
   <section><h2>The case at a glance</h2><div class="grid-2"><div class="card"><h3>Goal</h3><p>Create a prediction model using linear regression to predict temperature from the number of cricket chirps per 15 seconds.</p></div><div class="card"><h3>Process</h3><p>Clean the data in Python and build the model in KNIME.</p></div><div class="card"><h3>Result</h3><p>Obtain a best-fit equation for future predictions.</p></div><div class="card"><h3>Impact</h3><p>The model shows how historical data and measurable patterns can estimate unknown values by identifying correlations, building a predictive model, and translating statistical relationships into practical predictions.</p></div></div></section>
   <section><h2>From pattern to prediction</h2><div class="panel"><p style="margin:0">Chirp counts per 15 seconds are plotted against temperature, with the best-fit regression line used to estimate temperature for new observations.</p></div></section>
+  <section><h2>Data cleaning in Python</h2><p>The raw file had 59 readings. Outliers were removed with the 1.5 × IQR rule on both chirps and temperature, leaving 55 clean readings (12.5–46 chirps per 15 s, 49–81 °F) for the KNIME model.</p></section>
+  <section><h2>The Python notebook</h2><div class="embed doc"><iframe src="notebooks/chirp.html" title="Cricket chirp data-cleaning notebook" loading="lazy"></iframe></div>
+  <div class="embed-cap"><span>Code, outputs and charts from the notebook</span><a href="notebooks/chirp.html" target="_blank" rel="noopener">Open full notebook ↗</a></div></section>
   <div class="next">
     <a class="btn btn-ghost" href="index.html#work">← All projects</a>
     <a class="btn btn-primary" href="salary.html">Next: Salary prediction →</a>

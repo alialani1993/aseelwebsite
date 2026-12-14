@@ -33,18 +33,21 @@
     <div class="eyebrow">Case study / 03</div>
     <h1>Which states have the highest unmet health needs?</h1>
     <p class="lead">Using 2024 state data, I built a model to predict which states are most likely to have high levels of unmet health needs, so limited resources can go where they are needed most.</p>
-    <p class="meta"><strong>Tools:</strong> SQL · Python</p>
-    <div class="actions"><a class="btn btn-primary" href="https://drive.google.com/file/d/10A6aB4_v8_r9B1_5ykPULJHweI_O51se/view?usp=drive_link" target="_blank" rel="noopener">Open Python notebook ↗</a></div>
+    <p class="meta"><strong>Tools:</strong> Python (pandas, scikit-learn, Plotly)</p>
+    <div class="actions"><a class="btn btn-primary" href="notebooks/health.html" target="_blank" rel="noopener">View Python notebook ↗</a><a class="btn btn-ghost" href="https://colab.research.google.com/drive/1az8BUrjxFj-Ny61MQokEGG4FVcNq141y" target="_blank" rel="noopener">Open in Colab ↗</a></div>
   </div>
-  <div class="result"><div class="eyebrow">Key result</div><p>A model that flags the states most prone to high unmet health needs, built on 2024 state data.</p></div>
-  <section><h2>The case at a glance</h2><div class="grid-2"><div class="card"><h3>Goal</h3><p>Predict which states would have the highest levels of unmet health needs.</p></div><div class="card"><h3>Approach</h3><p>Cleaned the state data, then built and evaluated a predictive model in Python.</p></div><div class="card"><h3>Result</h3><p>A ranked view of the states most likely to face high unmet health needs.</p></div><div class="card"><h3>Impact</h3><p>Helps agencies, hospitals and nonprofits target funding, staff and outreach.</p></div></div></section>
+  <div class="result"><div class="eyebrow">Key result</div><p>California, Texas, Pennsylvania, Illinois and Idaho have the highest predicted rates of people skipping care because of cost. A random-forest model trained on 436,000 survey responses (CDC BRFSS 2024) caught 76% of people with unmet needs, and age, mental health, income and renting were the strongest drivers.</p></div>
+  <section><h2>The case at a glance</h2><div class="grid-2"><div class="card"><h3>Goal</h3><p>Predict which states would have the highest levels of unmet health needs.</p></div><div class="card"><h3>Approach</h3><p>Cleaned the 2024 CDC BRFSS survey (457,670 rows, 301 columns) down to 27 health, income and demographic features, then compared logistic regression with a random forest, balancing classes because only about 9% of people reported unmet need.</p></div><div class="card"><h3>Result</h3><p>The random forest reached 74% accuracy with 76% recall on people who couldn’t afford care, beating balanced logistic regression (72% recall). Top predicted states: California, Texas, Pennsylvania, Illinois and Idaho.</p></div><div class="card"><h3>Impact</h3><p>Helps agencies, hospitals and nonprofits target funding, staff and outreach.</p></div></div></section>
   <section><h2>Who could use it</h2><ul class="steps">
     <li><strong>Better resource allocation</strong> — agencies, hospitals and nonprofits can prioritize funding, healthcare workers, clinics or programs where needs are predicted to be greater.</li>
     <li><strong>Earlier intervention</strong> — spotting emerging gaps lets organizations act before access or outcomes worsen.</li>
     <li><strong>More informed planning</strong> — decision-makers can see where more infrastructure, services or outreach may be needed.</li>
     <li><strong>Identifying disparities</strong> — geographic differences in access highlight regions that may be underserved.</li>
     <li><strong>Data-driven funding</strong> — limited funding can go to the states with the greatest predicted need.</li></ul></section>
-  <section><h2>Explore the project</h2><div class="links"><a class="linkcard" href="https://drive.google.com/file/d/10A6aB4_v8_r9B1_5ykPULJHweI_O51se/view?usp=drive_link" target="_blank" rel="noopener"><strong>View the code →</strong><span>Project files on Google Drive</span></a></div></section>
+  <section><h2>What drives unmet health needs</h2><p>Feature importance from the random-forest model:</p><ol class="steps"><li><strong>Age group</strong> (20%)</li><li><strong>Days of poor mental health</strong> (12%)</li><li><strong>Household income</strong> (11%)</li><li><strong>Renting vs. owning a home</strong> (9%)</li><li><strong>Days poor health limited activity</strong> (8%)</li><li><strong>Time since last checkup</strong> (8%)</li></ol></section>
+  <section><h2>The Python notebook</h2><div class="embed doc"><iframe src="notebooks/health.html" title="Unmet health needs notebook" loading="lazy"></iframe></div>
+  <div class="embed-cap"><span>Code, outputs and charts from the notebook</span><a href="notebooks/health.html" target="_blank" rel="noopener">Open full notebook ↗</a></div></section>
+  <section><h2>Explore the project</h2><div class="links"><a class="linkcard" href="https://colab.research.google.com/drive/1az8BUrjxFj-Ny61MQokEGG4FVcNq141y" target="_blank" rel="noopener"><strong>Open in Colab →</strong><span>Run the notebook in Google Colab</span></a></div></section>
   <div class="next">
     <a class="btn btn-ghost" href="index.html#work">← All projects</a>
     <a class="btn btn-primary" href="chirp.html">Next: Chirp prediction →</a>
