@@ -189,3 +189,20 @@ section:last-of-type { border-bottom: 0; }
 .embed.slides iframe { aspect-ratio: 16 / 9.6; }
 .embed.doc iframe { height: 560px; }
 .embed-cap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 15px; color: var(--muted); margin-top: 10px; }
+/* KNIME interactive workflow */
+.knime{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:34px 30px;counter-reset:k}
+.kn{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;width:96px;text-align:center;cursor:default;outline:none}
+.kn:not(:last-child)::after{content:"";position:absolute;top:24px;left:calc(50% + 30px);width:36px;height:2px;background:#cbbfa8}
+.kn:not(:last-child)::before{content:"";position:absolute;top:20px;left:calc(50% + 62px);border:5px solid transparent;border-left:7px solid #cbbfa8}
+.kn-ic{width:48px;height:48px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:600;font-size:17px;box-shadow:0 2px 0 rgba(0,0,0,.12);transition:transform .18s, box-shadow .18s}
+.kn-name{font-size:13px;line-height:1.25;color:var(--ink)}
+.kn-tag{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#9a8a6c;border:1px dashed #cbbfa8;border-radius:99px;padding:1px 7px}
+.kn-branch .kn-ic{opacity:.85;outline:2px dashed #cbbfa8;outline-offset:3px}
+.kn:hover .kn-ic,.kn:focus .kn-ic{transform:translateY(-3px);box-shadow:0 8px 16px -6px rgba(0,0,0,.35)}
+.kn-tip{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(4px);width:230px;background:#1c1b19;color:#f3efe7;font-size:13px;line-height:1.45;text-align:left;padding:11px 13px;border-radius:10px;opacity:0;visibility:hidden;transition:.18s;z-index:5;pointer-events:none}
+.kn-tip strong{display:block;color:#e0c48e;font-weight:600;margin-bottom:3px}
+.kn-tip::after{content:"";position:absolute;top:100%;left:50%;margin-left:-6px;border:6px solid transparent;border-top-color:#1c1b19}
+.kn:hover .kn-tip,.kn:focus .kn-tip{opacity:1;visibility:visible;transform:translateX(-50%)}
+.kn-shot{margin-top:28px}.kn-shot summary{cursor:pointer;color:var(--muted,#6b6459);font-size:14px}
+.kn-shot img{width:100%;margin-top:12px;border:1px solid #e6dfd2;border-radius:10px}
+@media(max-width:600px){.knime{gap:28px 18px}.kn{width:84px}.kn::after,.kn::before{display:none}.kn-tip{width:190px}}
